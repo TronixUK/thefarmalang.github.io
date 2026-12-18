@@ -3,42 +3,29 @@
 
 > **Curiosity is the best tool in the toolbox.**
 
-Welcome to **The Farmalang** - a blog for curious minds who love figuring out how technology works and finding new ways to put it to use.
+Welcome to **The Farmalang**, a small corner of the internet where I share my **home lab journey**.
 
-Here you’ll find:
-
-- 💻 **Hands-on projects** for your next free afternoon
-- 📚 *Approachable guides* that break big ideas into manageable steps
-- 🔍 **Gadget experiments** and honest first impressions
-- ⚙️ Deep dives into the tools and ideas shaping our digital lives
+I'm brand new to all of this, and this site is an **ongoing project** that will grow as I learn. It's here to let people know what I'm up to, not to teach anything.
 
 ---
 
-## Find your next project
+## Where I'm at
 
-Whether you’re writing your first lines of code, building a home server, customizing your workspace, or testing a clever new device, there’s something here for every kind of tech hobbyist.
+I'm right at the start: lots of questions, plenty of browser tabs open, and a long list of things I want to try.
 
-Some projects are quick weekend builds. Others take patience, troubleshooting, and—let’s be honest—a few cups of coffee.
+> The goal isn't to get everything right on the first try. It's to **learn by doing**.
 
-> The goal isn’t to get everything right on the first try. It’s to **learn by doing** and share what we discover along the way.
+### What I want to learn
 
-### Around the workbench
-
-| Explore | Try |
+| Area | Goal |
 |:--|:--|
-| **Coding** | Build a tiny tool or automate a routine task |
-| **Hardware** | Tinker with components and useful little gadgets |
-| **Home tech** | Make your setup smarter, simpler, or more fun |
-| **Creative tools** | Experiment with software, design, and digital media |
+| **Home lab** | Set up, break, and rebuild a small lab at home |
+| **Networking** | Understand how everything talks to everything else |
+| **Self-hosting** | Run useful services on hardware I control |
+| **Automation** | Let scripts handle the boring routine tasks |
 
 ---
 
 🦖
 
-## Start exploring
-
-You don’t need to be an expert to get started. Bring your curiosity, take it one step at a time, and don’t be afraid to experiment.
-
-**Pick a topic. Grab your tools. Make something.**
-
-*Your next favorite project might be just around the corner.* 🚀
+*Nothing here is finished, and that's the point. Check back to see how it's going.* 🚀
