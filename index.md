@@ -25,4 +25,4 @@ This site is an **ongoing project** and will grow as I learn. It's here to let p
 
 🦖
 
-*Nothing here is finished, and that's the point.* 🚀
+*Nothing here is finished, and that's the point.* 
