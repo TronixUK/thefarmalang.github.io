@@ -2,47 +2,35 @@
 title: The Farmalang
 ---
 
-# thefarmalang.github.io
-# thefarmalang.site
+```
+╔════════════════════════════╗
+║        THE FARMALANG       ║
+╚════════════════════════════╝
+```
 
 > **Curiosity is the best tool in the toolbox.**
 
-Welcome to **The Farmalang** - a blog for curious minds who love figuring out how technology works and finding new ways to put it to use.
+---
 
-Here you’ll find:
+## 👋 About
 
-- 💻 **Hands-on projects** for your next free afternoon
-- 📚 *Approachable guides* that break big ideas into manageable steps
-- 🔍 **Gadget experiments** and honest first impressions
-- ⚙️ Deep dives into the tools and ideas shaping our digital lives
+Welcome to **The Farmalang**. I'm just getting started with building my own home lab, which is a small setup of computers and gadgets at home that I can learn and experiment with.
+
+This site is an **ongoing project** and will grow as I learn. It's here to let people know what I'm up to.
 
 ---
 
-## Find your next project
+## 🧭 What I want to do
 
-Whether you’re writing your first lines of code, building a home server, customizing your workspace, or testing a clever new device, there’s something here for every kind of tech hobbyist.
-
-Some projects are quick weekend builds. Others take patience, troubleshooting, and—let’s be honest—a few cups of coffee.
-
-> The goal isn’t to get everything right on the first try. It’s to **learn by doing** and share what we discover along the way.
-
-### Around the workbench
-
-| Explore | Try |
+| | |
 |:--|:--|
-| **Coding** | Build a tiny tool or automate a routine task |
-| **Hardware** | Tinker with components and useful little gadgets |
-| **Home tech** | Make your setup smarter, simpler, or more fun |
-| **Creative tools** | Experiment with software, design, and digital media |
+| 🖥️ **Build a home lab** | Set up a small lab at home and learn by trying things |
+| 🌐 **Understand how it all connects** | Learn how devices talk to each other |
+| 🗄️ **Run my own services** | Use my own equipment instead of relying on others |
+| ⚙️ **Save time** | Get the boring, repetitive jobs to do themselves |
 
 ---
 
 🦖
 
-## Start exploring
-
-You don’t need to be an expert to get started. Bring your curiosity, take it one step at a time, and don’t be afraid to experiment.
-
-**Pick a topic. Grab your tools. Make something.**
-
-*Your next favorite project might be just around the corner.* 🚀
+*Nothing here is finished, and that's the point.* 🚀
