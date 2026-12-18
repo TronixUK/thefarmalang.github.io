@@ -60,22 +60,21 @@ a {
   transition: all 0.2s ease;
 }
 
-#main_content ul li:before {
-  content: none !important;
-}
-
+#main_content ul,
 #main_content ul li {
+  list-style: none !important;
   color: #e6e6e6;
 }
 
 #main_content ul li::marker {
-  color: $accent !important;
+  content: "" !important;
 }
 
-#main_content ul li,
-#main_content ul li::before,
-#main_content ul li::after {
-  text-shadow: none;
+#main_content ul::before,
+#main_content ul::after,
+#main_content li::before,
+#main_content li::after {
+  content: none !important;
 }
 
 #main_content ul li:hover {
