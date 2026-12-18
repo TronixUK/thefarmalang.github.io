@@ -89,3 +89,9 @@ a {
   border-top: 1px dashed rgba($accent, 0.4);
   margin: 2em 0;
 }
+
+/* Hide the View on GitHub button */
+.btn-github,
+header .btn {
+  display: none !important;
+}
