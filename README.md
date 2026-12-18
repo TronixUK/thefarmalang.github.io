@@ -1,7 +1,7 @@
 # thefarmalang.github.io
 # thefarmalang.site
 
-> **Curiosity is the best tool in the toolbox.**
+> **Do i know what im doing?? The Answer is no**
 
 Welcome to **The Farmalang**, a small corner of the internet where I share my **home lab journey**.
 
