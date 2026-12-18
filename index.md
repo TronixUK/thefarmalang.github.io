@@ -1,6 +1,9 @@
 ---
 title: The Farmalang
 ---
+<p align="center">
+  <img src="/thefarmalang2.png" alt="The Farmalang logo" width="200">
+</p>
 
 > **Curiosity is the best tool in the toolbox.**
 
