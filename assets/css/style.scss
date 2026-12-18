@@ -60,8 +60,11 @@ a {
   transition: all 0.2s ease;
 }
 
-#main_content ul li:before {
-  content: none;
+#main_content ul li:before,
+ul li:before,
+li:before {
+  content: ">>" !important;
+  color: $accent !important;
 }
 
 #main_content ul li:hover {
