@@ -1,0 +1,56 @@
+---
+---
+
+@import "jekyll-theme-hacker";
+
+/* Header */
+header h1 {
+  text-shadow: 0 0 12px rgba(181, 232, 83, 0.45);
+  letter-spacing: 1px;
+}
+
+/* Section headings */
+#main-content h2 {
+  color: #b5e853;
+  text-shadow: 0 0 8px rgba(181, 232, 83, 0.35);
+  margin-top: 1.8em;
+}
+
+/* Quote at the top */
+#main-content blockquote {
+  border-left: 3px solid #b5e853;
+  background: rgba(181, 232, 83, 0.06);
+  padding: 12px 18px;
+  margin: 1.5em 0;
+  color: #e6e6e6;
+  font-size: 1.1em;
+}
+
+/* Goals list as cards */
+#main-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 1em 0;
+}
+
+#main-content ul li {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(181, 232, 83, 0.25);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease;
+}
+
+#main-content ul li:hover {
+  border-color: #b5e853;
+  box-shadow: 0 0 14px rgba(181, 232, 83, 0.2);
+  transform: translateX(4px);
+}
+
+/* Divider lines */
+#main-content hr {
+  border: none;
+  border-top: 1px dashed rgba(181, 232, 83, 0.35);
+  margin: 2em 0;
+}
