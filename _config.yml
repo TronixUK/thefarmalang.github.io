@@ -1,6 +1,6 @@
 title: The Farmalang
 description: >
-  A blog for curious minds who love figuring out how technology works
+  Following along as I start my home lab journey
 url: https://thefarmalang.site
 remote_theme: pages-themes/hacker@v0.2.0
 plugins:
