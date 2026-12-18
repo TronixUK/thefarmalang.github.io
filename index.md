@@ -46,8 +46,3 @@ You don’t need to be an expert to get started. Bring your curiosity, take it o
 **Pick a topic. Grab your tools. Make something.**
 
 *Your next favorite project might be just around the corner.* 🚀
-
-
----
-
-[![pages-build-deployment](https://github.com/Livingdead1989/thefarmalang.site/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Livingdead1989/thefarmalang.site/actions/workflows/pages/pages-build-deployment)
