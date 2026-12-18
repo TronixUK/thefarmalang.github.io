@@ -16,10 +16,10 @@ This site is an **ongoing project** and will grow as I learn. It's here to let p
 
 ## What I want to do
 
-- >> **Build a home lab** – set up a small lab at home and learn by trying things
-- >> **Understand how it all connects** – learn how devices talk to each other
-- >> **Run my own services** – use my own equipment instead of relying on others
-- >> **Save time** – get the boring, repetitive jobs to do themselves
+-  **Build a home lab** – set up a small lab at home and learn by trying things
+-  **Understand how it all connects** – learn how devices talk to each other
+-  **Run my own services** – use my own equipment instead of relying on others
+-  **Save time** – get the boring, repetitive jobs to do themselves
 
 ---
 
