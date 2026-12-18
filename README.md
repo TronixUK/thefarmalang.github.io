@@ -28,4 +28,4 @@ I'm right at the start: lots of questions, plenty of browser tabs open, and a lo
 
 🦖
 
-*Nothing here is finished, and that's the point. Check back to see how it's going.* 🚀
+*Nothing here is finished, and that's the point. Check back to see how it's going.*
