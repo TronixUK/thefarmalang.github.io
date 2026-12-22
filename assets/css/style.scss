@@ -95,3 +95,33 @@ a {
 header .btn {
   display: none !important;
 }
+
+/* Footer */
+.site-footer {
+  margin-top: 3em;
+  padding: 1.5em 0 1em;
+  border-top: 1px dashed $accent;
+  text-align: center;
+}
+
+.site-footer .footer-label {
+  display: inline-block;
+  margin: 0 0 0.9em;
+  padding: 4px 14px;
+  border: 1px solid rgba($accent, 0.6);
+  border-radius: 999px;
+  background: rgba($accent, 0.1);
+  color: lighten($accent, 12%);
+  font-size: 0.8em;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba($accent, 0.5);
+  box-shadow: 0 0 14px rgba($accent, 0.2);
+}
+
+.site-footer p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #9a9a9a;
+  font-size: 0.9em;
+}
