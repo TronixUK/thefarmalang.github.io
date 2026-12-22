@@ -5,11 +5,11 @@ title: The Farmalang
   <img src="/thefarmalang2.png" alt="The Farmalang logo" width="200">
 </p>
 
-> **Do i know what im doing?? The Answer is No**
+> **Do i know what im doing?? The Answer is No** ⚠️
 
 ---
 
-## About
+## About 🦕
 
 Welcome to **The Farmalang**. I'm just getting started with building my own home lab, which is a small setup of computers and gadgets at home that I can learn and experiment with.
 
@@ -17,7 +17,7 @@ This site is an **ongoing project** and will grow as I learn. It's here to let p
 
 ---
 
-## What I want to do
+## What I want to do 🦖
 
 -  **Build a home lab** – set up a small lab at home and learn by trying things
 -  **Understand how it all connects** – learn how devices talk to each other
@@ -26,6 +26,6 @@ This site is an **ongoing project** and will grow as I learn. It's here to let p
 
 ---
 
-🦖
+<img src="/msdoorcat.png" alt="Ninja cat riding a dinosaur" width="220">
 
 *Nothing here is finished, and that's the point.* 
