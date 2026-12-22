@@ -29,3 +29,8 @@ This site is an **ongoing project** and will grow as I learn. It's here to let p
 <img src="/msdoorcat.png" alt="Ninja cat riding a dinosaur" width="220">
 
 *Nothing here is finished, and that's the point.* 
+
+<div class="site-footer">
+  <p class="footer-label">⚠ Heads up</p>
+  <p>This is a personal blog. It may get updated as my home lab progresses, or it may just be left as it is. Either way, thanks for stopping by.</p>
+</div>
